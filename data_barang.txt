@@ -1,0 +1,5 @@
+BRG01;Beras Pandan Wangi;Sembako;65000;72000;15;5;1
+BRG02;Minyak Goreng 2L;Sembako;32000;36000;4;10;1
+BRG03;Gula Pasir 1Kg;Sembako;15000;17500;25;5;1
+BRG04;Teh Celup Kotak;Minuman;6000;8000;30;5;1
+BRG05;Kopi Bubuk 200g;Minuman;12000;15000;8;5;1
